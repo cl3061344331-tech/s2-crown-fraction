@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+# data and results stay local
+*.tif
+*.gpkg
+*.geojson
+*.shp
+*.csv
+*.xlsx
+*.sqlite
+example/results/
